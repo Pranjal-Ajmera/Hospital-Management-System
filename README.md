@@ -61,17 +61,6 @@ A full-stack Hospital Management System built using the MERN Stack. This project
 
 ---
 
-##  Project Structure
-
-Hospital-Management-System/
-│
-├── frontend/        # Patient Website
-├── dashboard/       # Admin Panel
-├── backend/         # Server & REST APIs
-└── README.md
-
-
----
 
 ##  Project Workflow
 
